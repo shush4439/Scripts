@@ -1,4 +1,4 @@
-!#/bin/bash 
+#!/bin/bash 
 
 read -p "The message you want : " Message
 read -p  "Time(seconds) ?: " Time

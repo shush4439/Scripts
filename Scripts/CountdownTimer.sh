@@ -1,9 +1,9 @@
 #!/bin/bash
 
-read -p "enter time to countdown in the format HH:MM:SS : " time_input
+read -p "Enter time to countdown in the format HH:MM:SS : " time_input
 
 if ! [[ "$time_input" =~ ^[0-9]{2}:[0-9]{2}:[0-9]{2}$ ]]; then
-  echo "error. invalid format. use format HH:MM:SS."
+  echo "Error. invalid format. use format HH:MM:SS."
   exit 1
 fi
 

@@ -1,4 +1,4 @@
-!#/bin/bash
+#!/bin/bash
 
 echo "Enter Number of Days"
 read N
