@@ -43,8 +43,8 @@ CountWordInFile.sh: ספירת שכיחות מילים בקובץ מסוים.
 
 הירשמו למערכת באמצעות שם משתמש ומייל שרשומים ב-GitHub:
 
-git config --global user.name "[YourName]"
-git config --global user.email "[yourEmail]"
+git config --global user.name "[your name]"
+git config --global user.email "[your email]"
 
 צרו Local Repository:
 
